@@ -8,4 +8,7 @@ repository = "https://github.com/SuperInstance/plato-math"
 keywords = ["vector", "math", "distance", "cosine", "embedding"]
 categories = ["mathematics", "science"]
 
+homepage = "https://github.com/SuperInstance/plato-math"
+documentation = "https://docs.rs/plato-math"
+readme = "README.md"
 [dependencies]
